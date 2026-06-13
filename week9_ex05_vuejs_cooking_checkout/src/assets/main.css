@@ -1,0 +1,31 @@
+/* ── Design Tokens ── */
+:root {
+  --bg:           #FAF8F5;
+  --surface:      #FFFFFF;
+  --border:       #E8E3DC;
+  --accent:       #E8A020;
+  --accent-dark:  #C4861A;
+  --text:         #1C1C1C;
+  --text-muted:   #6B6560;
+  --sold-out:     #8A9E8A;
+  --danger:       #C0392B;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --radius:       8px;
+  --shadow:       0 2px 12px rgba(0,0,0,0.07);
+}
+
+/* ── Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ── Utility ── */
+button { cursor: pointer; font-family: var(--font-body); }
+img    { display: block; max-width: 100%; }
